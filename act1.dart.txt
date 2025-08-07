@@ -1,0 +1,13 @@
+//Activity 1
+
+void main() {
+  dynamic g = 'Welcome';
+  dynamic u = 'Alice';
+  
+
+ print ('$g $u');
+ u= 25 ;
+ print ('$g! $u!'); 
+}
+
+//ang dahil baket hindi nag eerror kapag gumagamit ka ng dynamic ay dahil sinasabi mo sa compiler na pwede ito mag hold na Kahit anong value at pwede itong mapalitan habang umaandar ang code kaya Kahit palitan ng string to int ay hindi mag kakaproblema
